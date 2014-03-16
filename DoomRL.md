@@ -99,24 +99,17 @@ A list of the assemblies which can be made by combining mod packs with different
 ## Shotgun
 * Elephant Gun - Shotgun + PP
 * Tactical Shotgun - Combat Shotgun + PT
-* Heavy Shotgun - Shotgun or Double Shotgun + BB
 * Focused Double Shotgun - Double Shotgun + PAT
-* Autoshotgun - Shotgun or Double Shotgun - BBF
 
 ## Machine Guns
 * Gatling Gun - Chaingun + BB
-* Bulletstorm Chaingun - Chaingun + BBB
-* Autocannon - Minigun + PPFF
 
 ## Rocket Launchers
 * Micro Launcher - Rocket Launcher + TT
 * Tactical Rocket Launcher - Rocket Launcher + BBB
-* Mother-In-Law - Rocket Launcher + PPNF
 
 ## Plasma Weapons
 * Hyperblaster - Plasma Rifle + ATT
-* Plasma Rifle Mk. II - Plasma Rifle + BBT
-* Plasma Refractor - Plasma Rifle + PPPS
 
 ## BFGs
 * VBFG9000 - Any BFG9000 + PPP
