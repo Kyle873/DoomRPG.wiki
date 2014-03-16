@@ -1,3 +1,70 @@
+# Classes
+DoomRL includes 4 classes which have their own special abilities and playstyles.
+
+## Marine ![](http://i.imgur.com/BG8SK4V.png)
+* Trait: Ammo Chain - Rapid-fire weapons only consume 1 ammo per 4 shots, or 1 ammo per burst, depending on the weapon
+* Passive: Powerups last 50% longer
+
+## Scout ![](http://i.imgur.com/cf88RPm.png)
+* Trait: Sharpshooter - Pistols always do 8x their bas damage
+* Passive: Runs 10% faster
+
+## Technician ![](http://i.imgur.com/KchhNHD.png)
+* Trait: Scavenger - Can turn exotic or assembled weapons into modpacks, and unique weapons into exotic modpacks
+* Passive: Regular maps function as tracking maps. Can carry 8 modpacks. Has a higher chance of getting rare items from a Supply Crate
+
+## Renegade ![](http://i.imgur.com/1GJaq2s.png)
+- Trait: Shellshock - Fires 50% more pellets with multiple shot weapons
+- Passive: Switches weapons instantly. Armor has 1.5x protection, up to a max of 80%
+
+# Modpacks
+Modpacks are inserted into weapons to upgrade them and give them various different bonuses and special effects.
+
+## Normal Modpacks
+
+### Power Modpack ![](http://i.imgur.com/n1uIreN.png)
+* Increases damage
+* Increases explosive damage on rockets
+* Increases number of rays dealt by BFG attacks
+* Increases damage randomization on melee weapons
+
+### Bulk Modpack ![](http://i.imgur.com/NYopOFl.png)
+* Increases clip size by 30% or at least 1
+* Increases pellet count on single shot shotgun weapons
+* Increases impact damage on single shot rockets
+* Increases damage on melee weapons
+
+### Agility Modpack ![](http://i.imgur.com/5j0RbwM.png)
+* Increases hitscan accuracy by .5 (For those unfamiliar, the Pistol has a spread of 5.6 horizontal, 0 vertical, this will reduce it to 5.1, 0)
+* Increases projectile speed on projectile-firing weapons
+
+### Technical Modpack ![](http://i.imgur.com/Q4jdzYA.png)
+* Increases reload speed
+* Increases weapon switch speed on melee weapons
+
+## Exotic Modpacks
+
+### Sniper Modpack ![](http://i.imgur.com/TsxxEcx.png)
+- First mod makes first hitscan shot 100% accurate and increases accuracy by 2/2
+- Second mod makes all shots 100% accurate
+- Gives velocity scaling on projectiles and 100% accuracy
+
+### Firestorm Modpack ![](http://i.imgur.com/LOYFdN5.png)
+* Increases firerate on rapidfire weapons and pistols
+* Increases AOE radius on explosives
+* Increases number of BFG rays
+* Increases knockback and gives increases close combat damage to shotguns
+A second mod forces radius damage on AOE weapons, in addtion to further * increasing the radius
+
+### Nano Modpack ![](http://i.imgur.com/RrjviDW.png)
+* Gun makes 1 ammo per half a second while held, cannot be reloaded manually
+
+### Onyx Modpack ![](http://i.imgur.com/RdtiZTi.png)
+* Makes your currently worn armor indestructible
+
+### Armor Modpack ![](http://i.imgur.com/oGAMUEG.png)
+* Allows you to change armor from one color to another. Change security armor to commando armor, for instance. Works with all three color armors.
+
 # Assemblies
 A list of the assemblies which can be made by combining mod packs with different kinds of weapons.
 
