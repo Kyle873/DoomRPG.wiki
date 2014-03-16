@@ -109,7 +109,7 @@ A list of the assemblies which can be made by combining mod packs with different
 * Autocannon - Minigun + PPFF
 
 ## Rocket Launchers
-* Micro Launchre - Rocket Launcher + TT
+* Micro Launcher - Rocket Launcher + TT
 * Tactical Rocket Launcher - Rocket Launcher + BBB
 * Mother-In-Law - Rocket Launcher + PPNF
 
