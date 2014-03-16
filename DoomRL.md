@@ -6,7 +6,7 @@ DoomRL includes 4 classes which have their own special abilities and playstyles.
 * Passive: Powerups last 50% longer
 
 ## Scout ![](http://i.imgur.com/cf88RPm.png)
-* Trait: Sharpshooter - Pistols always do 8x their bas damage
+* Trait: Sharpshooter - Pistols always do 8x their base damage
 * Passive: Runs 10% faster
 
 ## Technician ![](http://i.imgur.com/KchhNHD.png)
