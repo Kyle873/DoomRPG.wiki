@@ -1,5 +1,5 @@
 # Randomizers
-* Credit - 20000
+* Credits - 20000
 * Health - 20001
 * Armor - 20002
 * Powerup - 20003
