@@ -11,7 +11,7 @@ DoomRL includes 4 classes which have their own special abilities and playstyles.
 
 ## Technician ![](http://i.imgur.com/KchhNHD.png)
 * Trait: Scavenger - Can turn exotic or assembled weapons into modpacks, and unique weapons into exotic modpacks
-* Passive: Regular maps function as tracking maps. Can carry 8 modpacks. Has a higher chance of getting rare items from a Supply Crate
+* Passive: Regular maps function as tracking maps. Can carry 8 modpacks
 
 ## Renegade ![](http://i.imgur.com/1GJaq2s.png)
 - Trait: Shellshock - Fires 50% more pellets with multiple shot weapons
