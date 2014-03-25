@@ -85,6 +85,7 @@
 * Small Stim - 20100
 * Medium Stim - 20101
 * Large Stim - 20102
+* Extra-Large Stim - 20103
 
 # Stim Vials
 * Strength Vial - 20110
