@@ -98,3 +98,5 @@
 * Luck Vial - 20117
 * Purifier Vial - 20118
 * Potency Vial - 20119
+* Invincibility Vial - 20120
+* Invisibility Vial - 20121
