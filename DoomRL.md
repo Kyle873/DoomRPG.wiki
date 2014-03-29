@@ -78,7 +78,7 @@ A list of the assemblies which can be made by combining mod packs with different
 * N - Nano Modpack
 
 # Generic
-* High Power Weapon (Non-Shotgun) - Weapon with more than 5 ammo in the clip + PB
+* High Power Weapon (Non-Shotgun) - Weapon with more than 5 ammo in the magazine + PB
 * Plasmatic Shrapnel - Any Shotgun + PS
 * Assault Rifle - Any rapid-fire Weapon + AAA
 * Burst Cannon - Any rapid-fire Weapon + PBB
@@ -94,14 +94,16 @@ A list of the assemblies which can be made by combining mod packs with different
 * Revolver - Pistol + AT
 * Storm Pistol - Pistol or Combat Pistol + TBB
 * Plasma Pistol - Pistol or Combat Pistol + PPT
+* Mini-Missile Pistol - Handcannon + AAT
 
 ## Shotguns
 * Elephant Gun - Shotgun + PP
 * Tactical Shotgun - Combat Shotgun + PT
 * Focused Double Shotgun - Double Shotgun + PAT
 * Autoshotgun - Shotgun/Double Shotgun + BBF
+* Heavy (Double/)Shotgun - Shotgun/Double Shotgun + BB
 
-## Machine Guns
+## Chainguns
 * Gatling Gun - Chaingun + BB
 * Bulletstorm Chaingun - Chaingun + BBB
 * Autocannon - Minigun + PPFF
@@ -109,7 +111,6 @@ A list of the assemblies which can be made by combining mod packs with different
 ## Rocket Launchers
 * Micro Launcher - Rocket Launcher + TT
 * Tactical Rocket Launcher - Rocket Launcher + BBB
-* Mini-Missile Pistol - Handcannon + AAT
 * Mother-In-Law - Rocket Launcher + PPNF
 
 ## Plasma Rifles
