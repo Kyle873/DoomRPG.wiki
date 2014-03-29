@@ -200,10 +200,9 @@ A list of the assemblies which can be made by combining mod packs with different
 * Sniper = Bounces longer?
 
 ### Revenant's Launcher - Unique
-* Nano = ... ?
+* Nano = Shots always home in
 * Firestorm = Fires both projectiles at the same time
 * Sniper = Shots never home in
-(more to come)
 
 ## Plasma Rifles
 
