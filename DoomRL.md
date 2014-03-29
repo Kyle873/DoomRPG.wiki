@@ -117,3 +117,34 @@ A list of the assemblies which can be made by combining mod packs with different
 
 # Notes
 * High-Powered assemblies require a weapon with more than 5 ammo in the clip in order to work
+
+# Unprocessed notes
+4M--
+* Autocannon - Minigun + PPFF
+* Plasma Refractor - Plasma Rifle + PPPS
+* Mother-In-Law - Rocket Launcher + PPNF
+3M--
+* Bulletstorm Chaingun - Chaingun + BBB
+* Focused Double Shotgun - Double Shotgun + PAT
+* Mini-Missile Pistol - Handcannon + AAT
+* Autoshotgun - Shotgun/Double Shotgun + BBF
+* Plasma Rifle Mk. II - Plasma Rifle + BBT
+* Plasma Pistol - Pistol/Combat Pistol + PPT
+
+## Exotic Effects on Legendaries/Uniques
+# Hurricane Cannon - LEGENDARY
+* Nano = Alternating infinite ammo fire
+* Firestorm = Rapidfire
+* Sniper = Mini-missiles become large (standard) missiles
+
+# Judge of the Dead - LEGENDARY
+* Nano = Fire 3 shots before reloading
+* Firestorm = Drunk Missile (+missile count?)
+* Sniper = Hitscan
+
+# Neuralstunner - LEGENDARY
+* Nano = Shots suck enemies in
+* Firestorm = Bonus damage with changed death animation
+* Sniper = Projectile speeds up dramatically, gains a trail
+
+(more to come)
