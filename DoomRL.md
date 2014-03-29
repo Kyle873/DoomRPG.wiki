@@ -174,7 +174,7 @@ A list of the assemblies which can be made by combining mod packs with different
 
 ### Anti-Freak Jackal - Unique
 * Nano = Magazine counter jumps up to 666. Gun can seemingly fire forever until let go, then next shot has to reload.
-* Firestorm = Greater explosive power, explosion turns blue.
+* Firestorm = Greater explosive power, explosion turns blue. Explosion becomes Plasma type?
 * Sniper = I have no clue, sorry. Super accurate?
 
 ### Grammaton Cleric Beretta - Unique
