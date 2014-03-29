@@ -197,7 +197,7 @@ A list of the assemblies which can be made by combining mod packs with different
 ### Quantum Tantrum Cannon - Unique
 * Nano = Fires three shots at once
 * Firestorm = More frequent trail explosions
-* Sniper = Bounces longer?
+* Sniper = Bounces twice as longer. Also intended to bounce faster every time, but doesn't work.
 
 ### Revenant's Launcher - Unique
 * Nano = Shots always home in
@@ -212,20 +212,20 @@ A list of the assemblies which can be made by combining mod packs with different
 * Sniper = Mag size increases to 52, stronger railgun.
 
 ### Lightweaver - Unique
-* Nano = ?
+* Nano = Primary fire gives the player 1 Cell when charging, altfire gives the player 25 Cells when charging
 * Firestorm = Both firing modes emit a powerful hurtful 'shield' when charging
 * Sniper = Altfire shoots out large projectile
 
 ## BFG
 
 ### BFG 10K - Unique
-* Nano = ?
+* Nano = Shots do not harm player via splash damage
 * Firestorm = Gun becomes full auto instead of burst-fire
 * Sniper = Shots have 0 spread
 
 ### Charch's Null Pointer - Unique
-* Nano = ??
-* Firestorm = .. Stun effect is smaller?
+* Nano = Up to 150 Null Fields can be in the world at once instead of 60
+* Firestorm = Up to 35 Null Fields can be in the world at once instead of 60, it has a smaller radius, along with the gun emitting a BFG style cone of Null Field tracers
 * Sniper = Fires a massive projectile that can stun anything within its radius
 
 ### Particle Beam Cannon - Unique (ma waifu)
