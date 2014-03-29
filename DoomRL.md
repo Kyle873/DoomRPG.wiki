@@ -131,20 +131,67 @@ A list of the assemblies which can be made by combining mod packs with different
 * Plasma Rifle Mk. II - Plasma Rifle + BBT
 * Plasma Pistol - Pistol/Combat Pistol + PPT
 
-## Exotic Effects on Legendaries/Uniques
-# Hurricane Cannon - LEGENDARY
+# Exotic Effects on Legendaries/Uniques
+## Hurricane Cannon - LEGENDARY
 * Nano = Alternating infinite ammo fire
 * Firestorm = Rapidfire
 * Sniper = Mini-missiles become large (standard) missiles
 
-# Judge of the Dead - LEGENDARY
+## Judge of the Dead - LEGENDARY
 * Nano = Fire 3 shots before reloading
 * Firestorm = Drunk Missile (+missile count?)
 * Sniper = Hitscan
 
-# Neuralstunner - LEGENDARY
+## Neuralstunner - LEGENDARY
 * Nano = Shots suck enemies in
 * Firestorm = Bonus damage with changed death animation
 * Sniper = Projectile speeds up dramatically, gains a trail
+
+## Shotguns
+
+### Jackhammer - Unique
+-- All exotic mods for this weapon decrease mag size (12 to 9)
+* Nano = Reloading does not consume ammo (perhaps chance based)
+* Firestorm = Gun goes full auto, no longer does 'bursts'
+* Sniper = Spread tightens considerably in the 3 round burst
+
+### Frag Shotgun - Unique
+* Nano = Shots have a chance of only using 1 ammo versus 4.
+* Firestorm = Full-auto, shots only use 1 ammo versus 4.
+* Sniper = Tighter spread
+
+### Quad Shotgun - Unique
+* Nano = Infinite ammo, it fires 1 barrel at a time.
+* Firestorm = Increased pellet count + splash damage
+* Sniper = Massively tightened vertical and horizontal spread
+
+## Pistols
+
+### Trigun - Unique
+* Nano = Shots pierce through enemies
+* Firestorm = Vastly increased damage
+* Sniper = Pellet count increased to 5
+
+### Anti-Freak Jackal - Unique
+* Nano = Magazine counter jumps up to 666. Gun can seemingly fire forever until let go, then next shot has to reload.
+* Firestorm = Greater explosive power, explosion turns blue.
+* Sniper = I have no clue, sorry. Super accurate?
+
+### Grammaton Cleric Beretta - Unique
+* Nano = 50% chance to not consume ammo on reload
+* Firestorm = 50% chance to fire two bullets for the price of one
+* Sniper = Burst-Mode fires 3 shots at once. Full Auto fires full mag at once.
+
+### Unknown Herald - Unique
+* Nano = "Double Penetrating" (fires two volleys in a wider horizontal arc)
+* Firestorm = "Double Penetrating" (fires two volleys instead of just one)
+* Sniper = All mini-missiles are clusterfucked into one
+
+### Mysterious Magnum - Unique
+* Nano = Random weapon effects kick in with every shot, not every reload
+* Firestorm = Normal shot has a substantially greater magazine that isn't shown
+* Sniper = No random weapon effects, replaced with more powerful rounds instead.
+
+## Rocket Launchers
 
 (more to come)
