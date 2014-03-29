@@ -194,4 +194,42 @@ A list of the assemblies which can be made by combining mod packs with different
 
 ## Rocket Launchers
 
+### Quantum Tantrum Cannon - Unique
+* Nano = Fires three shots at once
+* Firestorm = More frequent trail explosions
+* Sniper = Bounces longer?
+
+### Revenant's Launcher - Unique
+* Nano = ... ?
+* Firestorm = Fires both projectiles at the same time
+* Sniper = Shots never home in
 (more to come)
+
+## Plasma Rifles
+
+### Railgun - Unique
+* Nano = Shots use 2 shots versus 5
+* Firestorm = Explosive rounds
+* Sniper = Mag size increases to 52, stronger railgun.
+
+### Lightweaver - Unique
+* Nano = ?
+* Firestorm = Both firing modes emit a powerful hurtful 'shield' when charging
+* Sniper = Altfire shoots out large projectile
+
+## BFG
+
+### BFG 10K - Unique
+* Nano = ?
+* Firestorm = Gun becomes full auto instead of burst-fire
+* Sniper = Shots have 0 spread
+
+### Charch's Null Pointer - Unique
+* Nano = ??
+* Firestorm = .. Stun effect is smaller?
+* Sniper = Fires a massive projectile that can stun anything within its radius
+
+### Particle Beam Cannon - Unique (ma waifu)
+* Nano = Magazine ammo recharges
+* Firestorm = Fires smaller blasts. Gun goes full auto
+* Sniper = Uses all ammo at once for a supershot
