@@ -127,19 +127,18 @@ A list of the assemblies which can be made by combining mod packs with different
 ## Shotguns
 
 ### Jackhammer
-NOTE: All exotic mods for this weapon decrease mag size (12 to 9)
 * Nano - Reloading does not consume ammo (perhaps chance based)
 * Firestorm - Gun goes full auto, no longer does 'bursts'
-* Sniper - Spread tightens considerably in the 3 round burst
+* Sniper - Spread tightens considerably in the 3 round burst (Like a Hyperion weapon)
 
 ### Frag Shotgun
-* Nano - Shots have a chance of only using 1 ammo versus 4.
-* Firestorm - Full-auto, shots only use 1 ammo versus 4.
-* Sniper - Tighter spread
+* Nano - Shots have a chance of only using 1 ammo, chances increasing if your health is lower
+* Firestorm - Full-auto, shots only use 1 ammo versus 4, does less damage and fires less pellets
+* Sniper - Tighter spread, more damage
 
 ### Quad Shotgun
 * Nano - Infinite ammo, it fires 1 barrel at a time.
-* Firestorm - Increased pellet count + splash damage
+* Firestorm - If fired at close range, does extra damage, causes gibbing
 * Sniper - Massively tightened vertical and horizontal spread
 
 ## Pistols
@@ -150,23 +149,23 @@ NOTE: All exotic mods for this weapon decrease mag size (12 to 9)
 * Sniper - Pellet count increased to 5
 
 ### Anti-Freak Jackal
-* Nano - Magazine counter jumps up to 666. Gun can seemingly fire forever until let go, then next shot has to reload.
+* Nano - Magazine counter jumps up to 666. Gun can seemingly fire forever until let go, then next shot has to reload. (Can't actually fire it forever :P)
 * Firestorm - Greater explosive power, explosion turns blue. Explosion becomes Plasma type?
-* Sniper - I have no clue, sorry. Super accurate?
+* Sniper - Perfect accuracy
 
 ### Grammaton Cleric Beretta
 * Nano - 50% chance to not consume ammo on reload
-* Firestorm - 50% chance to fire two bullets for the price of one
+* Firestorm - 50% chance to fire two bullets per shot
 * Sniper - Burst-Mode fires 3 shots at once. Full Auto fires full mag at once.
 
 ### Unknown Herald
-* Nano - "Double Penetrating" (fires two volleys in a wider horizontal arc)
-* Firestorm - "Double Penetrating" (fires two volleys instead of just one)
+* Nano - Missile splits 12 times instead of 6
+* Firestorm - Fires two volleys
 * Sniper - All mini-missiles are clusterfucked into one
 
 ### Mysterious Magnum
 * Nano - Random weapon effects kick in with every shot, not every reload
-* Firestorm - Normal shot has a substantially greater magazine that isn't shown
+* Firestorm - When reloading, guarantees a special effect
 * Sniper - No random weapon effects, replaced with more powerful rounds instead.
 
 ## Rocket Launchers
@@ -174,7 +173,7 @@ NOTE: All exotic mods for this weapon decrease mag size (12 to 9)
 ### Quantum Tantrum Cannon
 * Nano - Fires three shots at once
 * Firestorm - More frequent trail explosions
-* Sniper - Bounces twice as longer. Also intended to bounce faster every time, but doesn't work.
+* Sniper - Bounces twice as longer. Also intended to bounce faster every time, but doesn't work
 
 ### Revenant's Launcher
 * Nano - Shots always home in
@@ -184,45 +183,45 @@ NOTE: All exotic mods for this weapon decrease mag size (12 to 9)
 ## Plasma Rifles
 
 ### Railgun
-* Nano - Shots use 2 shots versus 5
+* Nano - Shots use 2 ammo instead of 5
 * Firestorm - Explosive rounds
-* Sniper - Mag size increases to 52, stronger railgun.
+* Sniper - Railgun shot creates rings which thrust things away
 
 ### Lightweaver
 * Nano - Primary fire gives the player 1 Cell when charging, altfire gives the player 25 Cells when charging
 * Firestorm - Both firing modes emit a powerful hurtful 'shield' when charging
-* Sniper - Altfire shoots out large projectile
+* Sniper - Altfire shoots out large projectile which accelerates and does more damage
 
 ## BFG
 
 ### BFG 10K
 * Nano - Shots do not harm player via splash damage
 * Firestorm - Gun becomes full auto instead of burst-fire
-* Sniper - Shots have 0 spread
+* Sniper - Shots have no spread
 
 ### Charch's Null Pointer
-* Nano - Up to 150 Null Fields can be in the world at once instead of 60
-* Firestorm - Up to 35 Null Fields can be in the world at once instead of 60, it has a smaller radius, along with the gun emitting a BFG style cone of Null Field tracers
-* Sniper - Fires a massive projectile that can stun anything within its radius
+* Nano - Stunlock lasts longer
+* Firestorm - Emits a BFG cone spray of Null Field tracers
+* Sniper - Fires a slow-moving large projectile that can stun anything within its radius
 
 ### Particle Beam Cannon
 * Nano - Magazine ammo recharges
-* Firestorm - Fires smaller blasts. Gun goes full auto
-* Sniper - Uses all ammo at once for a supershot
+* Firestorm - Fires smaller blasts, full auto
+* Sniper - Uses all ammo at once for a super shot
 
 # Exotic Effects on Legendary Weapons
 
 ## Judge of the Dead
 * Nano - Fire 3 shots before reloading
-* Firestorm - Drunk Missile (+missile count?)
+* Firestorm - Drunk homing missiles
 * Sniper - Hitscan
 
 ## Hurricane Cannon
-* Nano - Alternating infinite ammo fire
-* Firestorm - Rapidfire
+* Nano - Alternating infinite ammo fire, sometimes gives ammo instead of using it
+* Firestorm - Rapid-fire
 * Sniper - Mini-missiles become large (standard) missiles
 
 ## Neuralstunner
 * Nano - Shots suck enemies in
-* Firestorm - Bonus damage with changed death animation
-* Sniper - Projectile speeds up dramatically, gains a trail
+* Firestorm - Double damage, stuns longer
+* Sniper - Railgun shot
