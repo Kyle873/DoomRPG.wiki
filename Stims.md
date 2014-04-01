@@ -8,11 +8,12 @@ The Purifier vial increases the duration of the Stat Stim by 10 seconds, from th
 # Powerup Stims
 Powerup stims are vials that give various special powers for a limited duration. Unlike the Stat stims, they are unaffected by the Potency or Purifier vials, and their time is affected solely by the amount of vials put into the Stim, at 10 seconds per vial.
 
-* **Invulnerability** vials will make you ignore all forms of damage.
-* **Invisibility** vials will make it difficult for enemies to target you, causing them to fire in somewhat random directions. This is especially useful against enemies with bullet weapons, like Former Human Commandos.
+* **Indestructible** vials will make you ignore all forms of damage.
+* **Shadow** vials will make it difficult for enemies to target you, causing them to fire in somewhat random directions. This is especially useful against enemies with bullet weapons, like Former Human Commandos.
 * **Infinity** vials allow weapons to be fired endlessly without consuming any ammunition.
 * **Chrono** vials will freeze enemies and projectiles in place, effectively making them harmless while the Powerup Stim is in effect.
 * **Adrenaline** vials function like much, much more potent Regeneration vials, massively boosting your HP and EP regeneration rates.
 * **Gravity** vials grant flight.
 * **Vampire** vials heal you by a percentage of the amount of damage you cause to enemies.
 * **Rage** vials increase your weapon speed twofold.
+* **Magnetic** vials pull monsters' drops to you
