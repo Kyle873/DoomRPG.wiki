@@ -1,0 +1,18 @@
+Stims are portable injected temporary stat increases. There are two forms of Stim vials that can be encountered through DoomRPG: Stat vials, and Powerup vials.
+# Stat Stims
+Stat stims are vials that increase the various [Stats](https://github.com/Kyle873/DoomRPG/wiki/Stats). In addition to the 8 vials for each of the Stats, there are also two other vials that affect how stat increases are handled.
+## Potency
+The Potency vial increases any other Stat vials present in the Stim by 5, so if 1 Agility, 1 Luck, and 8 Potency vials are placed into a small Stim, it will have the same effect as 9 Agility, 9 Luck, which would increase both stats by 45 points each. This does not affect Purifier vials.
+## Purifier
+The Purifier vial increases the duration of the Stat Stim by 10 seconds, from the default 30. Putting in 10 Purifier vials for example will increase the timer by 100, for a total of 130 seconds.
+# Powerup Stims
+Powerup stims are vials that give various special powers for a limited duration. Unlike the Stat stims, they are unaffected by the Potency or Purifier vials, and their time is affected solely by the amount of vials put into the Stim, at 10 seconds per vial.
+
+* **Invulnerability** vials will make you ignore all forms of damage.
+* **Invisibility** vials will make it difficult for enemies to target you, causing them to fire in somewhat random directions. This is especially useful against enemies with bullet weapons, like Former Human Commandos.
+* **Infinity** vials allow weapons to be fired endlessly without consuming any ammunition.
+* **Chrono** vials will freeze enemies and projectiles in place, effectively making them harmless while the Powerup Stim is in effect.
+* **Adrenaline** vials function like much, much more potent Regeneration vials, massively boosting your HP and EP regeneration rates.
+* **Gravity** vials grant flight.
+* **Vampire** vials heal you by a percentage of the amount of damage you cause to enemies.
+* **Rage** vials increase your weapon speed twofold.
