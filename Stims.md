@@ -2,7 +2,7 @@ Stims are portable injected temporary stat increases. There are two forms of Sti
 # Stat Stims
 Stat stims are vials that increase the various [Stats](https://github.com/Kyle873/DoomRPG/wiki/Stats). In addition to the 8 vials for each of the Stats, which increase their respective stats by 5 points each, there are also two other vials that affect how stat increases are handled.
 ## Potency
-The Potency vial increases any other Stat vials present in the Stim by 5, so if 1 Agility, 1 Luck, and 8 Potency vials are placed into a small Stim, it will have the same effect as 9 Agility, 9 Luck, which would increase both stats by 45 points each. This does not affect Purifier vials.
+The Potency vial increases any other Stat vials present in the Stim by 1, so if 1 Agility, 1 Luck, and 8 Potency vials are placed into a small Stim, it will have the same effect as 9 Agility vials, 9 Luck vials, which would increase both stats by 45 points each. This does not affect Purifier vials.
 ## Purifier
 The Purifier vial increases the duration of the Stat Stim by 10 seconds, from the default 30. Putting in 10 Purifier vials for example will increase the timer by 100, for a total of 130 seconds.
 # Powerup Stims
