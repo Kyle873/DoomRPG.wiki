@@ -16,4 +16,4 @@ Powerup stims are vials that give various special powers for a limited duration.
 * **Gravity** vials grant flight.
 * **Vampire** vials heal you by a percentage of the amount of damage you cause to enemies.
 * **Rage** vials increase your weapon speed twofold.
-* **Magnetic** vials pull monsters' drops to you
+* **Magnetic** vials pull monsters' drops to you.
