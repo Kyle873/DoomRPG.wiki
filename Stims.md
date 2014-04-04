@@ -1,4 +1,4 @@
-Stims are portable injected temporary stat increases. There are two forms of Stim vials that can be encountered through DoomRPG: Stat vials, and Powerup vials.
+Stims are portable injected temporary stat increases. There are two forms of Stim vials that can be encountered through Doom RPG: Stat vials, and Powerup vials.
 # Stat Stims
 Stat stims are vials that increase the various [Stats](https://github.com/Kyle873/DoomRPG/wiki/Stats). In addition to the 8 vials for each of the Stats, which increase their respective stats by 5 points each, there are also two other vials that affect how stat increases are handled.
 ## Potency
