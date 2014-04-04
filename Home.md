@@ -1,7 +1,7 @@
 # Installation
 If you are downloading the master zip file, do the following
 
-1. Extract the DoomRPG-Master folder to your (G)ZDoom folder
+1. Extract the DoomRPG-Master folder to your GZDoom folder
 2. Rename the DoomRPG-Master folder to DoomRPG
 
 # Running
