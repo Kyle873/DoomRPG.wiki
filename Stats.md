@@ -1,4 +1,3 @@
-# Introduction
 Stats govern all of your abilities in Doom RPG. There are 9 primary stats encompassing many secondary stats which can be upgraded.
 
 ## Strength 
