@@ -1,4 +1,4 @@
-Stats govern all of your abilities in Doom RPG. There are 9 primary stats encompassing many secondary stats which can be upgraded.
+Stats govern all of your abilities in Doom RPG. There are 8 primary stats encompassing many secondary stats which can be upgraded.
 
 ## Strength 
 Strength determines extra damage you deal with all types of attacks.
@@ -38,3 +38,14 @@ Determines your ammo carrying capacity and how many compounds of each type you c
 
 ## Luck
 Determines the rates at which most items drop.
+
+# Perks
+Perks are special enhancements that you receive when you upgrade a stat to 100 points or more. The following perks are available for each stat:
+* Strength: Doubled Strength when health is below 10%
+* Defense: Doubled Defense when health is below 10%
+* Vitality: No movement penalties and double HP regeneration rate below 10% health
+* Energy: Double EP regeneration rate if burned out
+* Regeneration: Regeneration speeds increases as your HP/EP gets lower
+* Agility: +30% Survival Bonus
+* Capacity: Ammo regeneration
+* Luck: Always have a full map and scanner
