@@ -91,6 +91,7 @@ A list of the assemblies which can be made by combining mod packs with different
 * Ripper - Chainsaw + TPPB
 
 ## Pistols
+* Silenced Pistol - Pistol + TT
 * Revolver - Pistol + AT
 * Storm Pistol - Pistol or Combat Pistol + TBB
 * Plasma Pistol - Pistol or Combat Pistol + PPT
