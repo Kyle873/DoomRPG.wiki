@@ -93,6 +93,7 @@ A list of the assemblies which can be made by combining mod packs with different
 ## Pistols
 * Silenced Pistol - Pistol + TT
 * Revolver - Pistol + AT
+* Shredder Pistol - Pistol + PT
 * Storm Pistol - Pistol or Combat Pistol + TBB
 * Plasma Pistol - Pistol or Combat Pistol + PPT
 * Mini-Missile Pistol - Handcannon + AAT
