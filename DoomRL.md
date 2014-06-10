@@ -53,8 +53,8 @@ Modpacks are inserted into weapons to upgrade them and give them various differe
 * Increases firerate on rapidfire weapons and pistols
 * Increases AOE radius on explosives
 * Increases number of BFG rays
-* Increases knockback and gives increases close combat damage to shotguns
-A second mod forces radius damage on AOE weapons, in addtion to further * increasing the radius
+* Increases knockback and increases close combat damage to shotguns
+* A second mod forces radius damage on AOE weapons, in addition to further increasing the radius
 
 ### Nano Modpack ![](http://i.imgur.com/RrjviDW.png)
 * Gun makes 1 ammo per half a second while held, cannot be reloaded manually
