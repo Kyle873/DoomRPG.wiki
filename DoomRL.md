@@ -248,3 +248,8 @@ A list of the assemblies which can be made by combining mod packs with different
 * Nano - Shots suck enemies in
 * Firestorm - Double damage, stuns longer
 * Sniper - Railgun shot
+
+## Baron blaster
+* Nano - Shots spray constant smaller blasts while travelling
+* Firestorm - Shots explode into smaller shots, which explode into even smaller shots
+* Sniper - Shots home in on enemies very aggressively
