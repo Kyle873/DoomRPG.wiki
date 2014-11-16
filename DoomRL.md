@@ -143,6 +143,11 @@ A list of the assemblies which can be made by combining mod packs with different
 * Firestorm - If fired at close range, does extra damage, causes gibbing
 * Sniper - Massively tightened vertical and horizontal spread
 
+### Steel Beast
+* Nano - Disrupts cybernetic enemies
+* Firestorm - Fires a huge amount of low damage pellets
+* Sniper - Fires a single explosive slug
+
 ## Pistols
 
 ### Trigun
