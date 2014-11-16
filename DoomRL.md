@@ -199,6 +199,22 @@ A list of the assemblies which can be made by combining mod packs with different
 * Firestorm - Both firing modes emit a powerful hurtful 'shield' when charging
 * Sniper - Altfire shoots out large projectile which accelerates and does more damage
 
+### Suss Gun
+* Nano - Shots rip through enemies
+* Firestorm - Shots bounce slightly toward enemies off walls
+* Sniper - Converts attack to a hitscan minigun
+
+### Plasma redirection cannon
+* Nano - Weapon recharges energy shields while idle
+* Firestorm - Shots explode into smaller shots
+* Sniper - Shots bounce three times instead of once
+
+### Hell's reign
+* Nano - Weapon slowly regenerates your health when idle
+* Firestorm - Fires red shots that explode on impact with enemies
+* Sniper - Shots are unaffected by gravity
+
+
 ## BFG
 
 ### BFG 10K
