@@ -1,6 +1,14 @@
 # Introduction
 Stats govern all of your abilities in Doom RPG. There are 8 primary stats encompassing many secondary stats which can be upgraded.
 
+# Level
+Your level determines your basic strength and progress through the game.
+Your level is increased by killing monsters, completing missions and achieving combos.
+
+# Rank Level
+Your rank level determines your standing within UAC.
+Rank will determine how much money you are paid by the UAC as well as the discount you will recieve when purchasing items from the shop.
+
 # Stat Tokens ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/tokens/TOKAA0.png)
 In order to increase your stats, you must spend Stat Tokens.
 Stat tokens will be given when leveling up but can also be found in the world as well.
