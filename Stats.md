@@ -1,6 +1,17 @@
+# Introduction
 Stats govern all of your abilities in Doom RPG. There are 8 primary stats encompassing many secondary stats which can be upgraded.
 
-## Strength 
+# Stat Tokens ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/tokens/TOKAA0.png)
+In order to increase your stats, you must spend Stat Tokens.
+Stat tokens will be given when leveling up but can also be found in the world as well.
+
+# Stat Cap Tokens ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/tokens/TOKBA0.png)
+In order to increase a stat past 100, you must have Stat Cap Tokens.
+The number of tokens you have will determine how high you can increase a stat past 100.
+If you have 20 tokens, you can increase any stat to a maximum of 120.
+Stat Cap Tokens can be found in the world.
+
+## Strength
 Strength determines extra damage you deal with all types of attacks.
 * Base Damage: Extra damage applied by your current level
 * Bonus Daamage: Bonus Damage applied by spending points in Strength
@@ -8,23 +19,27 @@ Strength determines extra damage you deal with all types of attacks.
 
 ## Defense
 Determines your resistance to all forms of damage.
-* Damage Taken: A percentage representation of how much damage you will take from all attacks
-* Mass: Represents the current mass of the player, higher values mean you will be less effected by knockback
+* Damage Reduction: A percentage representation of how much incoming damage will be reduced by
+* Mass: Represents the current mass of the player, higher values mean you will be less effected by knockback from weapons and projectiles
 
 ## Vitality
 Determines your max HP and regeneration rate.
 * Max HP: Your maximum HP
 * HP Regen: How much HP you regenerate
+* Status Resist: A percentage which will determine your chance to resist a status effect when being hit with one
 
 ## Energy
 Determines your max EP and regeneration rate.
 * Max EP: Your maximum EP
 * EP Regen: How much EP you regenerate
+* Aura Time: How much time you will have when applying an Aura effect
+* Aura Range: The range of your Aura to effect other players in a multiplayer game
 
 ## Regeneration
 Determines your regeneration rate and the time that Regeneration Spheres last.
 * HP/EP Timer: How much time passes between each regeneration cycle
 * Regen Bonus: How many seconds from a Regeneration Sphere's bonus are remaining
+* Toxicity Regen: How much time it will take for Toxicity to dissipate
 
 ## Agility
 Governs your movement, jumping and fire speeds as well as your survival bonus.
@@ -40,12 +55,14 @@ Determines your ammo carrying capacity and how many compounds of each type you c
 Determines the rates at which most items drop.
 
 # Perks
-Perks are special enhancements that you receive when you upgrade a stat to 100 points or more. The following perks are available for each stat:
-* Strength: Doubled Strength when health is below 10%
-* Defense: Doubled Defense when health is below 10%
-* Vitality: No movement penalties and double HP regeneration rate below 10% health
-* Energy: Double EP regeneration rate if burned out
-* Regeneration: Regeneration speeds increases as your HP/EP gets lower
-* Agility: +30% Survival Bonus
-* Capacity: Ammo regeneration
-* Luck: Always have a full map and scanner
+Perks are special enhancements that you receive when you upgrade a stat to 100 points or more.
+The following perks are available for each stat:
+
+* **Strength**: Damage Exponentially increases as health lowers
+* **Defense**: Damage taken Exponentially decreases as health lowers
+* **Vitality**: No movement penalties and double HP regeneration rate below 10% health
+* **Energy**: Double EP regeneration rate if burned out and allows stacking of multiple Auras at once
+* **Regeneration**: Regeneration speeds increases as your HP/EP gets lower
+* **Agility**: +30% Survival Bonus and faster movement speeds increase regeneration rates
+* **Capacity**: Ammo regeneration
+* **Luck**: Always have a full map and scanner
