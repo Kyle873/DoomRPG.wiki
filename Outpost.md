@@ -32,4 +32,4 @@ You can use this computer to change the current skill level without the need to 
 You can use this to convert your different tokens to other types, for a price.
 
 # Minigames
-See the Minigames page for more information on the various minigames you can engage in.
+See the [Minigames](https://github.com/Kyle873/DoomRPG/wiki/Minigames) page for more information on the various minigames you can engage in.

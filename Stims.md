@@ -2,6 +2,7 @@ Stims are portable injected temporary stat increases. There are two forms of Sti
 
 # Injectors ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/stims/STIMB0.png)
 Injectors are what are used to actually store the compounds for usage.
+Injectors can be found both in the world and by killing white aura enemies.
 There are 4 different injector sizes, which hold varying amounts of compounds
 
 * **Small** will hold 10 compounds.
