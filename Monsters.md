@@ -22,10 +22,10 @@ Each aura the monster has will double it's respective stat.
 * Will not fear anything.
 
 ## Defense ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/graphics/auras/AuraGree.png)
-* Reflecting projectiles back at the user.
+* Reflects projectiles back at the user.
 * Not recieving pain or going into their pain state.
 * Not affected by radius damage from things such as explosions.
-* Try to avoid getting with melee range.
+* Try to avoid getting within melee range.
 * Cannot be blasted by things such as the Repulsion skill.
 * Cannot be ripped by certain projectiles.
 
@@ -59,12 +59,12 @@ Each aura the monster has will double it's respective stat.
 
 ## Shadow ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/graphics/auras/AuraBlac.png)
 Enemies which have all 9 auras active at once will become a shadow enemy with extremely high stats and abilities for their level.
-These enemies will recieve names and should be priority targets to take down, as hteir combined abilities can quickly overwhelm a player if they are not prepared.
+These enemies will recieve names and should be priority targets to take down, as their combined abilities can quickly overwhelm a player if they are not prepared.
 
 # Regeneration Cycle
 Like you, enemies will regenerate a portion of their health every so often, determined by their regeneration stat.
 
 # Megabosses
-Under certain circumstances, you will encounter extremely difficult enemies known as megabosses.
-These bosses are extremely difficult with special and unique behaviors and can only be encountered after reaching level 50.
+Under certain circumstances, you will encounter enemies known as megabosses.
+These bosses are extremely difficult, having special and unique behaviors and can only be encountered after reaching level 50.
 When killed, megabosses will provide a tremendous amount of loot.
