@@ -1,7 +1,7 @@
 # Introduction
 Doom RPG has an extensive optiosn menu which will allow you to customize the mod to your liking and playstyle.
 
-# options
+# Options
 Below is a detailed explanation of the options and what they each do.
 
 ## XP System
