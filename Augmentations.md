@@ -14,4 +14,4 @@ Augmentation canisters and upgrade canisters can be bought from the shop, found 
 # Slots ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/augs/AUGUB0.png)
 You can only activate as many augmentations as you have available slots for.
 To increase the number of slots you have, you must find an augmentation slot upgrade.
-Augmentation slot upgrades can be bought from the slot, found as extremely rare drops from enemies or found in the world.
+Augmentation slot upgrades can be bought from the shop, found as extremely rare drops from enemies or found in the world.
