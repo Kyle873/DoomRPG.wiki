@@ -1,0 +1,83 @@
+# Introduction
+Items are things that you pick up and use to do various things that are beneficial. This page will only cover items newly added by the mod or old items which have had their behavior changed.
+
+# World Spawning System
+When a level is loaded, a special run is performed on every health bonus in the world. It will spawn differing and random items around itself to provide you with more varied loot. Higher luck will give higher chances of more things spawning. All armor bonuses are also now replaced with health bonuses to provide more drop variety.
+
+# Ammo
+
+## Small Backpack ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/ammo/ASCHA0.png)
+This backpack will restore 10% of your ammo reserves.
+
+## Backpack
+This backpack will restore 25% of your ammo reserves.
+
+## Big Backpack ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/ammo/GPAKA0.png)
+This backpack will restore 50% of your ammo reserves.
+
+# Health
+
+## Stimpack
+Restores 5% of your health.
+
+## Medikit
+Restores 10% of your health.
+
+## Large Medikit ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/health/MEDLA0.png)
+Restores 25% of your health.
+
+## Extra-Large Medikit ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/health/MEDXA0.png)
+Restores 50% of your Health.
+
+## Med Pack ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/health/MEDPA0.png)
+Restores 75% of your health.
+
+## Surgery Kit ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/health/MEDSA0.png)
+Restores all of your health.
+
+## Soulspheres
+There are now multiple varieties of soulspheres:
+* ***Blue*** will restore 100 of your health.
+* ***Green*** will restores 200 of your health.
+* ***Red*** will restore 300 of your health.
+Soulspheres will also clear any status effects you may currently have.
+
+## Continue ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/health/CONTA0.png)
+When holding a continue and if you die, the continue you will be consumed in order to save you. Think of them as extra lives.
+
+# Powerups
+
+## Invulnerability Charge ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/powerups/CRG2A0.png)
+When used, will give you 30 seconds of invulnerability.
+Any projectiles you are hit with will be reflected and bounced back to the enemy.
+
+## Invisibility Charge ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/powerups/CRG1A0.png)
+More effective than a blur sphere. Gives you 60 seconds of complete invisibility, making it extremely difficult for monsters to notice and target you.
+
+## Time Sphere ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/powerups/TIMEA0.png)
+Will freeze time for 10 seconds, completely stopping enemies and projectiles in their tracks.
+
+## Regeneration Sphere ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/powerups/REGNA0.png)
+Charges your health and EP regeneration cycles for a short time. The higher your regeneration stat, the longer it will last and the faster it will regenerate.
+
+## Wings ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/powerups/WINGA0.png)
+Allow you to fly until you reach the end of the current level.
+
+## Megasphere
+* Gives you +300 health.
+* Restores your currently worn armor to max durability.
+* Clears your status effects.
+* Fully replenishes your EP.
+* Fully charges your [Shield](https://github.com/Kyle873/DoomRPG/wiki/Shield).
+
+# Tokens
+See the [Stats](https://github.com/Kyle873/DoomRPG/wiki/Stats) and [Skills](https://github.com/Kyle873/DoomRPG/wiki/Skills) pages for more information on how tokens work.
+
+## Mega Token
+Gives you 5 of each token type.
+
+## Big Mega Token
+Gives you 10 of each token type.
+
+# Generic Loot
+These items are found during collection type [Missions](https://github.com/Kyle873/DoomRPG/wiki/Missions) and can be handed in for XP, rank and loot.
