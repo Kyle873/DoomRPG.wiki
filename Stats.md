@@ -6,7 +6,7 @@ Your level determines your basic strength and progress through the game.
 Your level is increased by killing monsters, completing missions and achieving combos.
 
 # Rank Level
-Your rank level determines your standing within UAC.
+Your rank level determines your standing within the UAC.
 Rank will determine how much money you are paid by the UAC as well as the discount you will recieve when purchasing items from the shop.
 
 # Stat Tokens ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/tokens/TOKAA0.png)
@@ -20,7 +20,7 @@ If you have 20 tokens, you can increase any stat to a maximum of 120.
 Stat Cap Tokens can be found in the world.
 
 ## Strength
-Strength determines extra damage you deal with all types of attacks.
+Determines extra damage you deal with all types of attacks.
 * Base Damage: Extra damage applied by your current level
 * Bonus Daamage: Bonus Damage applied by spending points in Strength
 * Total Damage: The Total of Base Damage and Bonus Damage together
@@ -31,15 +31,15 @@ Determines your resistance to all forms of damage.
 * Mass: Represents the current mass of the player, higher values mean you will be less effected by knockback from weapons and projectiles
 
 ## Vitality
-Determines your max HP and regeneration rate.
-* Max HP: Your maximum HP
-* HP Regen: How much HP you regenerate
+Determines your max health and regeneration rate.
+* Max HP: Your maximum health
+* HP Regen: How much health you regenerate per cycle
 * Status Resist: A percentage which will determine your chance to resist a status effect when being hit with one
 
 ## Energy
 Determines your max EP and regeneration rate.
 * Max EP: Your maximum EP
-* EP Regen: How much EP you regenerate
+* EP Regen: How much EP you regenerate per cycle
 * Aura Time: How much time you will have when applying an Aura effect
 * Aura Range: The range of your Aura to effect other players in a multiplayer game
 
@@ -74,3 +74,8 @@ The following perks are available for each stat:
 * **Agility**: +30% Survival Bonus and faster movement speeds increase regeneration rates
 * **Capacity**: Ammo regeneration
 * **Luck**: Always have a full map and scanner
+
+# Survival Bonus
+This is a special attribute which works as a last stand mechanic.
+When you take a hit that would kill you, a check is done against your survival bonus.
+If the check succeeds, you will not be killed by the attack and will have a chance to recover or otherwise get away.
