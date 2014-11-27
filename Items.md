@@ -43,7 +43,7 @@ In addition to healing you, they will also clear any status effects you may curr
 * ***Red*** will restore 300 of your health.
 
 ## Continue ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/health/CONTA0.png)
-When holding a continue and if you die, the continue you will be consumed in order to save you. Think of them as extra lives.
+When holding a continue and if you die, the continue will be consumed in order to save you. Think of them as extra lives.
 
 # Powerups
 
