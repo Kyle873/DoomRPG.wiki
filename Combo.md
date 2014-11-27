@@ -1,5 +1,5 @@
 # Introduction
-The combo system allows you to kill enemies in rapid succession in order to gain bonus XP and rnak.
+The combo system allows you to kill enemies in rapid succession in order to gain bonus XP and raak.
 
 # Explanation
 When an enemy is killed, you will gain +1 to your combo counter and your combo timer will reset.
