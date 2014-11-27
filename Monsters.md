@@ -5,26 +5,26 @@ Monsters are the things trying to kill you. Kill them first.
 Like you, monsters also have a level and stats which will affect their abilities in various ways.
 
 * **Strength** will determine the amount of increased damage they will deal to you.
-* **Defense** will determine the amount of damage reduction they will recieve from attacks.
+* **Defense** will determine the amount of damage reduction they will receive from attacks.
 * **Vitality** will determine their max health.
 * **Energy** will determine their chances of having auras.
-* **Regeneratio** will determine how much health they will regenerate when performing a regeneration cycle.
+* **Regeneration** will determine how much health they will regenerate when performing a regeneration cycle.
 * **Agility** will determine how fast they can move.
 * **Capacity** will determine how much money they will drop when killed.
 * **Luck** will determine the amount of auras they can have.
 
 # Auras
 Like you, monsters can also have one or multiple auras which will give them special abilities.
-Each aura the monster has will double it's respective stat.
+Each aura a monster has will double its respective stat.
 
 ## Strength ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/graphics/auras/AuraRed.png)
 * Use missile attacks on you much more often.
 * Will not fear anything.
 
 ## Defense ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/graphics/auras/AuraGree.png)
-* Reflects projectiles back at the user.
-* Not recieving pain or going into their pain state.
-* Not affected by radius damage from things such as explosions.
+* Reflect projectiles back at the user.
+* Do not receive pain or go into their pain state.
+* Are not affected by radius damage from things such as explosions.
 * Try to avoid getting within melee range.
 * Cannot be blasted by things such as the Repulsion skill.
 * Cannot be ripped by certain projectiles.
@@ -59,7 +59,7 @@ Each aura the monster has will double it's respective stat.
 
 ## Shadow ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/graphics/auras/AuraBlac.png)
 Enemies which have all 9 auras active at once will become a shadow enemy with extremely high stats and abilities for their level.
-These enemies will recieve names and should be priority targets to take down, as their combined abilities can quickly overwhelm a player if they are not prepared.
+These enemies will receive names and should be priority targets to take down, as their combined abilities can quickly overwhelm a player if they are not prepared.
 
 # Regeneration Cycle
 Like you, enemies will regenerate a portion of their health every so often.
