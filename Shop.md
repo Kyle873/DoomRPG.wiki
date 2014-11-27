@@ -24,6 +24,7 @@ Withdrawing and depositing items has a 1% cost to your EP per use outside the ou
 # Shop Card ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/credits/UCRDA0.png) ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/credits/UCRDB0.png) ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/credits/UCRDC0.png) ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/credits/UCRDD0.png) ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/credits/UCRDE0.png)
 While playing, you may find UAC cards which provide you with a discount as well as other benefits.
 Finding a new card will replace your old card with the upgraded version.
+Discount benefits from a card will only apply when shopping at the outpost.
 
 * **Bronze** will provide a 5% discount.
 * **Silver** will provide a 10% discount.
