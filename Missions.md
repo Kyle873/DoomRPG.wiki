@@ -21,7 +21,7 @@ During normal play, enemies will spawn in around you and must be killed.
 Higher difficulties will spawn in more and tougher enemies as well as require you to kill more of them.
 
 ## Assassination
-Will pick an enemy type, when you enter a level which contains that enemy, it will pick a random one and make them the assassinatio ntarget.
+Will pick an enemy type, when you enter a level which contains that enemy, it will pick a random one and make them the assassination target.
 Targets will always have a shadow aura and increased level.
 Higher difficulties will pick harder enemies and increase their level.
 
