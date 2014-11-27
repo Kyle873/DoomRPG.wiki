@@ -16,7 +16,7 @@ The battery is generally responsible for modifying the charge rate of the shield
 The capacitor is generally responsible for modifying the charge rate and delay rate of the shield.
 
 ## Accessory ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/shields/accessories/SHACA0.png)
-The accessory give the shield unique effects and abilities which can be triggered in various ways.
+Accessories give the shield unique effects and abilities which can be triggered in various ways.
 
 # Stats
 Each shield has 4 stats which govern it's behavior and ability.
@@ -29,7 +29,7 @@ After the initial delay rate, the shield will begin to charge.
 Every charge cycle the shield's charge will increase by this amount.
 
 ## Delay Rate
-When a shield is struck, it's charging cycle is inturrupted and must it wait this long before charging cycles can begin again.
+When a shield is struck, it's charging cycle is inturrupted and it must wait this long before charging cycles can begin again.
 
 ## Charge Interval
 An internal stat which is not visible to the player.
