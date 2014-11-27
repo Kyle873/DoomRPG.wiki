@@ -62,7 +62,8 @@ Enemies which have all 9 auras active at once will become a shadow enemy with ex
 These enemies will recieve names and should be priority targets to take down, as their combined abilities can quickly overwhelm a player if they are not prepared.
 
 # Regeneration Cycle
-Like you, enemies will regenerate a portion of their health every so often, determined by their regeneration stat.
+Like you, enemies will regenerate a portion of their health every so often.
+The amount of health they will regenerate is determined by their regeneration stat.
 
 # Megabosses
 Under certain circumstances, you will encounter enemies known as megabosses.
