@@ -19,7 +19,7 @@ Dropping an item will fail if you are too close to a wall or obstacle which woul
 
 # Locker
 You can access the locker system via the shop and deposit/withdraw your items there.
-Withdrawing and depositing items has a 1% cost to your EP per use.
+Withdrawing and depositing items has a 1% cost to your EP per use outside the outpost.
 
 # Shop Card ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/credits/UCRDA0.png) ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/credits/UCRDB0.png) ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/credits/UCRDC0.png) ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/credits/UCRDD0.png) ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/credits/UCRDE0.png)
 While playing, you may find UAC cards which provide you with a discount as well as other benefits.
