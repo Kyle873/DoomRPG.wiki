@@ -10,10 +10,10 @@ You have several options here.
 
 I do ask you keep a few things in mind though, as sometimes I get a lot of reports and a lot of them can be prevented by following these steps:
 
-* Read a few pages back in thread. Chances are if the bug is fairly obvious or common, I already know about it or someone has already posted about it.
+* Read a few pages back in the forum thread. Chances are if the bug is fairly obvious or common, I already know about it or someone has already posted about it.
 * Provide as much information as you can. When/where did the bug occur? What were you doing when it happened? Can you make it happen again consistantly?
 * Are you running the latest version of the mod? Doom RPG is updated a lot, and bugs which you report could potentially be fixed in a new version which you do not have.
-* Make sure you are running the latest version of GZDoom. Older versions may not play nice with some of the newer featues in the engine which are being used.
+* Make sure you are running the latest version of GZDoom. Older versions may not play nice with some of the newer features in the engine which are being used.
 * Check my [TODO list](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/TODO.txt) list to see if I've already got it written down.
 
 ## I have a feature suggestion
@@ -40,7 +40,7 @@ You can find the latest version [here](http://devbuilds.drdteam.org/gzdoom/).
 ## My framerate is tanking/The game is running extremely slow
 This can generally happen when you are playing a map with over 1000 monsters or said number of monsters are all within the same area.
 This is due to how ZDoom's actor logic works and is handled.
-Doom RPG is an extremely intensive mod and needs to process upwards of 5 scripts per enemy. This can take a lot of CPU power to do and may cause lag aon older machines.
+Doom RPG is an extremely intensive mod and needs to process upwards of 5 scripts per enemy. This can take a lot of CPU power to do and may cause lag on older machines.
 
 ## The launcher is crashing/not working properly
 You need to have the .NET Framework 4.5 installed in order for the launcher to function properly.
