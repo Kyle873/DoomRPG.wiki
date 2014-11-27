@@ -39,3 +39,6 @@ Unlike the Stat stims, they are unaffected by the Potency or Purifier vials, and
 * **Vampire** vials heal you by a percentage of the amount of damage you cause to enemies.
 * **Rage** vials increase your weapon speed twofold.
 * **Magnetic** vials pull monsters' drops to you.
+
+# Detox Stims ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/stims/STIMC0.png)
+A special type of stim which will completely remove all of your toxicity.
