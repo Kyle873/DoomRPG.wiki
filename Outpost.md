@@ -11,7 +11,7 @@ This is a limitation of the mod and engine itself and cannot be worked around.
 
 # Mission Counter
 The mission counter is where you can go to recieve missions.
-See the Missions page to get more detailed information on mission types and how to complete them.
+See the [Missions](https://github.com/Kyle873/DoomRPG/wiki/Missions) page to get more detailed information on mission types and how to complete them.
 
 # Level Transporter
 You can use the level transporter to view stats on all the levels you have visited and to transport back to them at will.

@@ -204,7 +204,7 @@ Will disable fancy graphical aura effects for either players, monsters or both.
 Will determine whether moving, crouching and jumping will affect your regeneration speeds.
 
 ### Shop Anywhere
-Determine whether you can access the shop outside of the Outpost.
+Determine whether you can access the shop outside of the [Outpost](https://github.com/Kyle873/DoomRPG/wiki/Outpost).
 
 ### Rank Payout Interval
 Determines How many minutes between UAC payments.
