@@ -13,8 +13,9 @@ Rank will determine how much money you are paid by the UAC as well as the discou
 In order to increase your stats, you must spend Stat Tokens.
 Stat tokens will be given when leveling up but can also be found in the world as well.
 
-# Wildcard Tokens ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/tokens/TOKBA0.png)
+# Wildcard Tokens ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/tokens/TOKCA0.png)
 Wildcard Tokens can be used at the Token Converter to convert them into either Stat Tokens or Skill Tokens.
+Wildcard Tokens can be found in the world or by using the special Wildcard leveling mode.
 
 # Stat Cap
 By default, you can only increase a stat to a maximum of 100.
