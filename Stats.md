@@ -13,11 +13,13 @@ Rank will determine how much money you are paid by the UAC as well as the discou
 In order to increase your stats, you must spend Stat Tokens.
 Stat tokens will be given when leveling up but can also be found in the world as well.
 
-# Stat Cap Tokens ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/tokens/TOKBA0.png)
-In order to increase a stat past 100, you must have Stat Cap Tokens.
-The number of tokens you have will determine how high you can increase a stat past 100.
-If you have 20 tokens, you can increase any stat to a maximum of 120.
-Stat Cap Tokens can be found in the world.
+# Wildcard Tokens ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/tokens/TOKBA0.png)
+Wildcard Tokens can be used at the Token Converter to convert them into either Stat Tokens or Skill Tokens.
+
+# Stat Cap
+By default, you can only increase a stat to a maximum of 100.
+You can increase a stat past 100 up to the maximum of your current level + 100.
+For example, if you are level 25, you can increase any stat to a maximum of 125.
 
 ## Strength
 Determines extra damage you deal with all types of attacks.
