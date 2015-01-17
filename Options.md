@@ -214,4 +214,4 @@ How far enemies will toss their drops.
 Allows you to respecialize your characters stats or skills for half your total credits.
 
 ## Character Save/Load/Wipe
-Allows you to save your character so it can be used between wads.
+Allows you to save your character so it can be used between WADs and level sets.
