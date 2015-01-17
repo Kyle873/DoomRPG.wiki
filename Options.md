@@ -85,16 +85,11 @@ When you pick up Stat Tokens or level up, your stats will automatically be assig
 ### Stat Preference
 When using the stat randomizer, it will prefer this stat over all others to put points into.
 
-### Special Stat Start
-Special starting modes which have majorly different effects on your stats
-* **Hyper-Luck** will give you tons of luck, but start you with extremely low max health.
-* **Speed Demon** will make you extremely fast, but recieve tons of damage per hit.
-* **Magic Man** will start you with an extremely high max EP, but also reduce your max health and increase damage taken.
-
 ### Level-Up Token Gain Rate
 Determines how you will recieve Stat Tokens when leveling up.
-* **Static** will give you 5 tokens plus 1 extra for every 10 levels.
 * **Skill Level** will give you less on higher skill levels plus 1 extra for every 10 levels.
+* **Static** will give you 3 tokens plus 1 extra for every 10 levels.
+* **Wildcard** Works similar to Static, except the tokens will be Wildcard Tokens instead of Stat/Skill Tokens.
 
 ### Agility-Based Weapon Speed
 When enabled, will allow your agility stat to determine weapon firing speeds.
