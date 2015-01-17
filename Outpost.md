@@ -32,7 +32,7 @@ You can shoot the target in order to gauge the amount of damage your weapons are
 You can use this computer to change the current skill level without the need to restart the game.
 
 # Token Converter
-You can use this to convert your different tokens to other types, for a price.
+You can use this to convert your different tokens to other token types.
 
 # Minigames
 See the [Minigames](https://github.com/Kyle873/DoomRPG/wiki/Minigames) page for more information on the various minigames you can engage in.
