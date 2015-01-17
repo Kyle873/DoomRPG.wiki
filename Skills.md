@@ -5,7 +5,7 @@ Skills are special abilities that you can use.
 EP is essentially the equivalent of Mana in Doom RPG.
 EP is spent on many things, including using skills, quick-charging your [Shield](https://github.com/Kyle873/DoomRPG/wiki/Shield), and withdrawing/depositing items into the Locker.
 
-# Skill Tokens ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/tokens/TOKCA0.png)
+# Skill Tokens ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/tokens/TOKBA0.png)
 In order to learn and upgrade skills, you must use Skill Tokens.
 Learning a new skill will only cost one token.
 To upgrade a skill, you must have the amount of tokens equal to the new level of the skill you wish to upgrade.
