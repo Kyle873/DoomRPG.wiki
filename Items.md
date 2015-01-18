@@ -4,6 +4,9 @@ Items are things that you pick up and use to do various things that are benefici
 # World Spawning System
 When a level is loaded, a special run is performed on every health bonus in the world. It will spawn differing and random items around itself to provide you with more varied loot. Higher luck will give higher chances of more things spawning. All armor bonuses are also now replaced with health bonuses to provide more drop variety.
 
+# UAC Supply Crates ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/crates/CRATA0.png)
+Sometimes you will find UAC Supply Crates which you can use to see their contents. You may take items out of the crate but not put them in. Crates have a chance to replace certain items in the world. Whoever opens the crate first will determine the contents. Those with higher Luck have a better chance of getting rarer items. The more players there are in multiplayer, the more items the crate will contain.
+
 # Ammo
 
 ## Small Backpack ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/ammo/ASCHA0.png)
