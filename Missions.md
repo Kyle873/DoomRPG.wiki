@@ -1,5 +1,5 @@
 # Introduction
-You can accept different missions in the Outpost in order to gain XP, rank and loot.
+You can accept different missions in the Outpost in order to gain XP, rank, credits and loot.
 
 # Mission Types
 
