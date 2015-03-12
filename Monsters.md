@@ -44,6 +44,7 @@ Each aura a monster has will double its respective stat.
 
 ## Regeneration ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/graphics/auras/AuraPurp.png)
 * Enter their regeneration cycle much faster.
+* Regenerate enemies around them.
 
 ## Agility ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/graphics/auras/AuraOran.png)
 * Move and react at double their speed.
