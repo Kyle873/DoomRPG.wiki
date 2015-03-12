@@ -43,7 +43,7 @@ There are now multiple varieties of soulspheres.
 In addition to healing you, they will also clear any status effects you may currently have.
 * ***Blue*** will restore 100 of your health.
 * ***Green*** will restores 200 of your health.
-* ***Red*** will restore 300 of your health.
+* ***Red*** will restore your health to 200% of your max health.
 
 ## Continue ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/health/CONTA0.png)
 When holding a continue and if you die, the continue will be consumed in order to save you. Think of them as extra lives.
