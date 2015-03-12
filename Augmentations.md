@@ -8,7 +8,7 @@ Battery drain is determined by how many augmentations you have active and how hi
 # Unlocking and Upgrading ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/augs/AUGCA0.png) ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/augs/AUGUA0.png)
 To unlock an augmentation, you must first use an augmentation canister.
 These will allow you to unlock an augmentation of your choice.
-To upgrade an augmentation, you must use an augmentation upgrade canister.
+To upgrade an augmentation, you must both have an augmentation canister and an equal number of augmentation upgrade canisters to the level you are upgrading to.
 Augmentation canisters and upgrade canisters can be bought from the shop, found as rare drops from enemies or found in the world.
 
 # Slots ![](https://raw.githubusercontent.com/Kyle873/DoomRPG/master/DoomRPG/sprites/augs/AUGUB0.png)
