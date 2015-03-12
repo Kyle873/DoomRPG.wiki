@@ -26,6 +26,7 @@ For example, if you are level 25, you can increase any stat to a maximum of 125.
 Determines extra damage you deal with all types of attacks.
 * Base Damage: Extra damage applied by your current level
 * Bonus Daamage: Bonus Damage applied by spending points in Strength
+* Bonus Multiplier: Bonus damage multiplier given by Auras and Augmentations
 * Total Damage: The Total of Base Damage and Bonus Damage together
 
 ## Defense
