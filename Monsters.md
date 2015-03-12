@@ -25,7 +25,6 @@ Each aura a monster has will double its respective stat.
 * Reflect projectiles back at the user.
 * Do not receive pain or go into their pain state.
 * Are not affected by radius damage from things such as explosions.
-* Try to avoid getting within melee range.
 * Cannot be blasted by things such as the Repulsion skill.
 * Cannot be ripped by certain projectiles.
 
