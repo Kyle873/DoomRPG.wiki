@@ -46,3 +46,8 @@ Doom RPG is an extremely intensive mod and needs to process upwards of 5 scripts
 You need to have the .NET Framework 4.5 installed in order for the launcher to function properly.
 You can get it from [here](http://www.microsoft.com/en-ca/download/details.aspx?id=30653).
 Note that .NET 4.5 will not work on Windows XP, hence, the launcher will also not work either.
+
+## I cannot see basic HUD elements such as health, armor, ammo, etc
+Make sure you have your HUD size set to fullscreen.
+You can do this by opening the console with ~ and putting in "screenblocks 11".
+Also be sure that the alternate HUD is not enabled as it will conflict with Doom RPG's HUD.
