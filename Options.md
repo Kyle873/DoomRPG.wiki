@@ -68,8 +68,16 @@ When enabled and your toxicity reaches 25%, 50% and 75%, you will recieve variou
 ### Mission Kills Affected By Monsters
 When enabled and If you have a mission which requires you to kill monsters and if a monster is killed by infighting which would satisfy your mission condition is killed, it will be added to your total anyway.
 
+### Monster Population %
+If you're playing a map set that overpopulates its' maps with monsters (these are typically "slaughterwads", where the gimmick is that monsters are thrown at you in hordes, which is something DoomRPG doesn't handle well due to its' innate complexity), adjusting this down will reduce the number of monsters within the maps so that its' total count is only a percentage of what is normally present.
+
+If you have problems with framerates due to really high monster counts, or there are too many for DoomRPG to register (around 16,000 or so), then try bumping this slider down from 100% before starting to play.
+
 ### Map Special Event Chance
-The chance of a special event occuring when you enter a new map.
+The chance of a special event occurring when you enter a new map.
+
+### Event Interval
+As you play, previously completed maps (which are reachable again from the Level Transporter) will have special events that come and go every few minutes. This setting determines how long an event will stick around if you are not playing on the map the event is occurring in.
 
 ## Stat System
 
