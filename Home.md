@@ -20,4 +20,4 @@ Generally when running the mod, it's a good idea to setup a batch or shell file 
 `gzdoom.exe -file "DoomRL Arsenal Beta 7.94.wad" "DoomRL HUD.wad" DoomRPG\DoomRPG DoomRPG\DoomRPG-RLArsenal`
 
 ### Doom RPG with DoomRL and DoomRL Monster Pack
-`C:\games\Doom\gzdoom.exe -file "DoomRL Arsenal Beta 7.94.wad" "DoomRL HUD.wad" "DoomRL Monsters Beta 4.6.wad" DoomRPG\DoomRPG DoomRPG\DoomRPG-RLArsenal DoomRPG\DoomRPG-RLMonsters`
+`C:\games\Doom\gzdoom.exe -file "DoomRL Arsenal Beta 7.94.wad" "DoomRL HUD.wad" "DoomRL Monsters Beta 5.2.wad" DoomRPG\DoomRPG DoomRPG\DoomRPG-RLArsenal DoomRPG\DoomRPG-RLMonsters`
