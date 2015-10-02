@@ -1,5 +1,5 @@
 # Classes
-DoomRL includes 4 classes which have their own special abilities and playstyles.
+DoomRL includes 5 classes which have their own special abilities and playstyles.
 
 ## Marine ![](http://i.imgur.com/BG8SK4V.png)
 * Trait: Ammo Chain - Rapid-fire weapons only consume 1 ammo per 4 shots, or 1 ammo per burst, depending on the weapon
@@ -14,8 +14,12 @@ DoomRL includes 4 classes which have their own special abilities and playstyles.
 * Passive: Regular maps function as tracking maps. Can carry 8 modpacks
 
 ## Renegade ![](http://i.imgur.com/1GJaq2s.png)
-- Trait: Shellshock - Fires 50% more pellets with multiple shot weapons
-- Passive: Switches weapons instantly. Armor has 1.5x protection, up to a max of 80%
+* Trait: Shellshock - Fires 50% more pellets with multiple shot weapons
+* Passive: Switches weapons instantly. Armor has 1.5x protection, up to a max of 80%
+
+## Demolitionist ![](http://i.imgur.com/HYbXepe.png)
+* Trait: Fireangel - Immunity to splash damage
+* Passive: Halved ammo consumption on all non-shell based weapons that use more than 1 ammo per shot, rounded down
 
 # Modpacks
 Modpacks are inserted into weapons to upgrade them and give them various different bonuses and special effects.
@@ -77,179 +81,276 @@ A list of the assemblies which can be made by combining mod packs with different
 * F - Firestorm Modpack
 * N - Nano Modpack
 
-# Generic
-* High Power Weapon (Non-Shotgun) - Weapon with more than 5 ammo in the magazine + PB
-* Plasmatic Shrapnel - Any Shotgun + PS
-* Assault Rifle - Any rapid-fire Weapon + AAA
-* Burst Cannon - Any rapid-fire Weapon + PBB
-* Nano Shrapnel - Any Shotgun + PPN
-* Nanomanufacture Ammo - Any ranged non-Shotgun, non-BFG + BBBN
-* Demolition Ammo - any 10mm-based Weapon + PTTF
+## Generic
+* High Power Weapon - Any non-shotgun with more than 5 ammo in the clip + PB
+* Nanomanufacture Ammo - Any ranged non-shotgun, non-BFG + BBBN
+* Demolition Ammo - Any 10mm-based weapon + PTTF
+* Piercing Blade - Any bladed melee weapon + AP
+* Plasma Infusion - RL, MG, PR, ML, NL, BL, CS or CK + PATT
+* Assault Rifle (Single-shot) - Any rapid-fire weapon + AAA
+* Burst Cannon (Tri-shot) - Any rapid-fire weapon + PBB
 
-## Chainsaws
+
+## Chainsaw
 * Double Chainsaw - Chainsaw + PPB
 * Ripper - Chainsaw + TPPB
 
-## Pistols
-* Silenced Pistol - Pistol + TT
+
+## Pistol
 * Revolver - Pistol + AT
+* Storm Pistol - Any Pistol + TBB
+* Plasma Pistol - Any Pistol + PPT
 * Shredder Pistol - Pistol + PT
-* Storm Pistol - Pistol or Combat Pistol + TBB
-* Plasma Pistol - Pistol or Combat Pistol + PPT
+* Silenced Pistol - Pistol + TT
+### Handcannon
 * Mini-Missile Pistol - Handcannon + AAT
 
-## Shotguns
-* Elephant Gun - Shotgun + PP
-* Tactical Shotgun - Combat Shotgun + PT
-* Focused Double Shotgun - Double Shotgun + PAT
-* Autoshotgun - Shotgun/Double Shotgun + BBF
-* Heavy (Double/)Shotgun - Shotgun/Double Shotgun + BB
 
-## Chainguns
+## Shotgun
+* Elephant Gun - Shotgun + PP
+* Shrapnel Cannon - Shotgun + PA
+* Plasmatic Shrapnel - Any Shotgun + PS
+* Heavy Shotgun - Any Shotgun + BB
+* Nano-Shrapnel - Any Shotgun + PPN
+* Auto Shotgun - Shotgun + BBF
+### Combat Shotgun
+* Tactical Shotgun - Combat Shotgun + PT
+* Conqueror Shotgun - Combat Shotgun + BBAP
+### Double Shotgun
+* Focused Double Shotgun - Double Shotgun + PAT
+* Auto Double Shotgun - Double Shotgun + BBF
+* Shredder Shotgun - Double Shotgun + PT
+### Super Shotgun
+* Megaton Shotgun - Super Shotgun + BBBF
+### Plasma Shotgun
+* Plasma Mk.II Shotgun - Plasma Shotgun + BBT
+
+
+## Chaingun
 * Gatling Gun - Chaingun + BB
 * Bulletstorm Chaingun - Chaingun + BBB
+### Battle Rifle
+* Silenced Battle Rifle - Battle Rifle + TT
+* Bulletstorm Battle Rifle - Battle Rifle + BBB
+* Super Machinegun - Battle Rifle + PBBF
+* Anti-Materiel Rifle - Battle Rifle + SAPP
+### Minigun
 * Autocannon - Minigun + PPFF
 
-## Rocket Launchers
+
+## Rocket Launcher
 * Micro Launcher - Rocket Launcher + TT
 * Tactical Rocket Launcher - Rocket Launcher + BBB
+* Grenade Launcher - Rocket Launcher + AAA
 * Mother-In-Law - Rocket Launcher + PPNF
+### Missile Launcher
+* Cluster Bomb Launcher - Missile Launcher + BAFF
+### Napalm Launcher
+* Flamethrower - Napalm Launcher + PF
 
-## Plasma Rifles
-* Plasma Rifle Mk. II - Plasma Rifle + BBT
+
+## Plasma Rifle
 * Hyperblaster - Plasma Rifle + ATT
+* Plasma Mk.II Rifle - Plasma Rifle + BBT
 * Plasma Refractor - Plasma Rifle + PPPS
+### Laser Rifle
+* Energy Shotgun - Laser Rifle + BBS
+* Gauss Rifle - Laser Rifle + PAFS
+### Nuclear Plasma Rifle
+* Nuclear Plasma Mk.II Rifle - Nuclear Plasma Rifle + BBT
+* Nuclear Energy Shotgun - Nuclear Plasma Rifle + BBS
 
-## BFGs
+
+## BFG9000
 * VBFG9000 - Any BFG9000 + PPP
 * Biggest Fucking Gun - Any BFG9000 + BBFF
+* Zeus Cannon - BFG9000 + PPTT
 
-# Exotic Effects on Unique Weapons
 
-## Shotguns
+# Unique Mod Effects
 
 ### Jackhammer
-* Nano - Reloading does not consume ammo (perhaps chance based)
-* Firestorm - Gun goes full auto, no longer does 'bursts'
-* Sniper - Spread tightens considerably in the 3 round burst (Like a Hyperion weapon)
-
-### Frag Shotgun
-* Nano - Shots have a chance of only using 1 ammo, chances increasing if your health is lower
-* Firestorm - Full-auto, shots only use 1 ammo versus 4, does less damage and fires less pellets
-* Sniper - Tighter spread, more damage
-
-### Quad Shotgun
-* Nano - Infinite ammo, it fires 1 barrel at a time.
-* Firestorm - If fired at close range, does extra damage, causes gibbing
-* Sniper - Massively tightened vertical and horizontal spread
-
-### Steel Beast
-* Nano - Disrupts cybernetic enemies
-* Firestorm - Fires a huge amount of low damage pellets
-* Sniper - Fires a single explosive slug
-
-## Pistols
-
-### Trigun
-* Nano - Shots pierce through enemies
-* Firestorm - Vastly increased damage
-* Sniper - Pellet count increased to 5
-
-### Anti-Freak Jackal
-* Nano - Magazine counter jumps up to 666. Gun can seemingly fire forever until let go, then next shot has to reload. (Can't actually fire it forever :P)
-* Firestorm - Greater explosive power, explosion turns blue. Explosion becomes Plasma type?
-* Sniper - Perfect accuracy
-
-### Grammaton Cleric Beretta
-* Nano - 50% chance to not consume ammo on reload
-* Firestorm - 50% chance to fire two bullets per shot
-* Sniper - Burst-Mode fires 3 shots at once. Full Auto fires full mag at once.
-
-### Unknown Herald
-* Nano - Missile splits 12 times instead of 6
-* Firestorm - Fires two volleys
-* Sniper - All mini-missiles are clusterfucked into one
-
-### Mysterious Magnum
-* Nano - Random weapon effects kick in with every shot, not every reload
-* Firestorm - When reloading, guarantees a special effect
-* Sniper - No random weapon effects, replaced with more powerful rounds instead.
-
-## Rocket Launchers
-
-### Quantum Tantrum Cannon
-* Nano - Fires three shots at once
-* Firestorm - More frequent trail explosions
-* Sniper - Bounces twice as longer. Also intended to bounce faster every time, but doesn't work
-
-### Revenant's Launcher
-* Nano - Shots always home in
-* Firestorm - Fires both projectiles at the same time
-* Sniper - Shots never home in
-
-## Plasma Rifles
+* NANO MOD      Chance when reloading for it to not consume ammo
+* FIRESTORM MOD Accelerated burst-fire rate
+* SNIPER MOD    First shot is close to 100% accurate, each further shot diminishes it
 
 ### Railgun
-* Nano - Shots use 2 ammo instead of 5
-* Firestorm - Explosive rounds
-* Sniper - Railgun shot creates rings which thrust things away
+* NANO MOD      Reduced ammo consumption
+* FIRESTORM MOD Railgun shots explode after impact
+* SNIPER MOD    Increased knockback on enemies
+
+### Mysterious Magnum
+* NANO MOD      Switches fire mode after each shot
+* FIRESTORM MOD 100% chance of fire mode change
+* SNIPER MOD    Increases damage greatly, but disables fire modes
+
+### BFG10K
+* NANO MOD      No self harm damage
+* FIRESTORM MOD Fully automatic fire
+* SNIPER MOD    Almost perfect accuracy
+
+### Unknown Herald
+* NANO MOD      Shots split 12 times instead of 6
+* FIRESTORM MOD Fires two shots at once
+* SNIPER MOD    Splitshots do not spread apart
+
+### Frag Shotgun
+* NANO MOD      Increased chance of not using ammo the lower your health is
+* FIRESTORM MOD Reduces ammo consumption, fully automatic fire, decreased damage
+* SNIPER MOD    Increases number of pellets by 3 and increases damage by 1
+
+### Quad Shotgun
+* NANO MOD      Fires one barrel after another at high speed, reduced damage, infinite ammo
+* FIRESTORM MOD Does extra damage at pointblank
+* SNIPER MOD    Massively reduces spread
 
 ### Lightweaver
-* Nano - Primary fire gives the player 1 Cell when charging, altfire gives the player 25 Cells when charging
-* Firestorm - Both firing modes emit a powerful hurtful 'shield' when charging
-* Sniper - Altfire shoots out large projectile which accelerates and does more damage
+* NANO MOD      Gives you Cell ammo whenever it recharges
+* FIRESTORM MOD When recharging, lightly damages enemies in front of you
+* SNIPER MOD    Altfire fires a powerful bolt of accelerating energy
 
-### Suss Gun
-* Nano - Shots rip through enemies
-* Firestorm - Shots bounce slightly toward enemies off walls
-* Sniper - Converts attack to a hitscan minigun
+### Trigun
+* NANO MOD      75% chance of reloading instantly
+* FIRESTORM MOD Fires three shots with a fixed horizontal spread
+* SNIPER MOD    Each shot that hits an enemy increases damage by 100%,\nlost if you miss, reload or switch guns
 
-### Plasma redirection cannon
-* Nano - Weapon recharges energy shields while idle
-* Firestorm - Shots explode into smaller shots
-* Sniper - Shots bounce three times instead of once
+### Grammaton Cleric Beretta
+* NANO MOD      All missed shots do not expend ammo
+* FIRESTORM MOD Enemies you hit will take 50% extra damage from all sources
+* SNIPER MOD    Discharges multiple bullets in a single shot based on the current mode
 
-### Hell's reign
-* Nano - Weapon slowly regenerates your health when idle
-* Firestorm - Fires red shots that explode on impact with enemies
-* Sniper - Shots are unaffected by gravity
+### Anti Freak Jackal / Hellsing ARMS Casull
+* NANO MOD      Becomes an awesome cosmic gun that has as much ammo as you need for the plot
+* FIRESTORM MOD Shots explode into holy flaming crosses on the ground
+* SNIPER MOD    Shots autoaim at enemies
 
+### Quantum Tantrum Cannon
+* NANO MOD      Fires two smaller shots to each side of the main shot
+* FIRESTORM MOD Shots explode twice as fast
+* SNIPER MOD    Shots bounce twice as much, and explode with great force against walls
 
-## BFG
-
-### BFG 10K
-* Nano - Shots do not harm player via splash damage
-* Firestorm - Gun becomes full auto instead of burst-fire
-* Sniper - Shots have no spread
+### Revenant's Launcher
+* NANO MOD      Becomes Nightmare Revenant cannons
+* FIRESTORM MOD Becomes a Heavy Revenant cannon
+* SNIPER MOD    Carries 8 missiles and fires fast
 
 ### Charch's Null Pointer
-* Nano - Stunlock lasts longer
-* Firestorm - Emits a BFG cone spray of Null Field tracers
-* Sniper - Fires a slow-moving large projectile that can stun anything within its radius
+* NANO MOD      Null field lasts much longer
+* FIRESTORM MOD Multiple mini null fields envelop enemies in front of you
+* SNIPER MOD    Null field travels forwards slowly from your weapon
 
 ### Particle Beam Cannon
-* Nano - Magazine ammo recharges
-* Firestorm - Fires smaller blasts, full auto
-* Sniper - Uses all ammo at once for a super shot
+* NANO MOD      Weapon automatically recharges, cannot be reloaded
+* FIRESTORM MOD Rapidfire
+* SNIPER MOD    Fire triple-strength shot
 
-# Exotic Effects on Legendary Weapons
+### Plasma Redirection Beam
+* NANO MOD      Weapon recharges energy shields while idle
+* FIRESTORM MOD Shots explode into smaller shots
+* SNIPER MOD    Shots bounce three times instead of once
 
-## Judge of the Dead
-* Nano - Fire 3 shots before reloading
-* Firestorm - Drunk homing missiles
-* Sniper - Hitscan
+### Steel Beast
+* NANO MOD      Disrupts cybernetic enemies
+* FIRESTORM MOD Fires a huge amount of low damage pellets
+* SNIPER MOD    Fires a single explosive slug
 
-## Hurricane Cannon
-* Nano - Alternating infinite ammo fire, sometimes gives ammo instead of using it
-* Firestorm - Rapid-fire
-* Sniper - Mini-missiles become large (standard) missiles
+### Suss Gun
+* NANO MOD      Shots rip through enemies
+* FIRESTORM MOD Shots bounce slightly toward enemies off walls
+* SNIPER MOD    Converts attack to a hitscan minigun
 
-## Neuralstunner
-* Nano - Shots suck enemies in
-* Firestorm - Double damage, stuns longer
-* Sniper - Railgun shot
+### MIRV Launcher
+* NANO MOD      Fires more rockets the longer you fire
+* FIRESTORM MOD Faster firerate, but drunk missiles
+* SNIPER MOD    Plas-charge rocket warheads
 
-## Baron Blaster
-* Nano - Shots spray constant smaller blasts while travelling
-* Firestorm - Shots explode into smaller shots, which explode into even smaller shots
-* Sniper - Shots home in on enemies very aggressively
+### MA75-B Assault Rifle
+* NANO MOD      Grenades do not consume ammo when fired
+* FIRESTORM MOD Grenades explode into smaller grenades
+* SNIPER MOD    Greatly increased accuracy and no recoil
+
+### WSTE-M5 Shotgun
+* NANO MOD      Pellets have a small chance of giving you free shells
+* FIRESTORM MOD Super fast firerate and reloading
+* SNIPER MOD    Fires twin accurate powerful slugs
+
+### Widowmaker SMG
+* NANO MOD      Creates ammo-stealing spiders
+* FIRESTORM MOD Creates explosive suicide spiders
+* SNIPER MOD    Creates gun spiders
+
+### Chameleon Rifle
+* NANO MOD      Unlocks Ironwind mode
+* FIRESTORM MOD Unlocks Hellfire mode
+* SNIPER MOD    Unlocks Energetic mode
+
+### Nanomachic Armament Generator
+* NANO MOD      Unlocks Ironwind mode
+* FIRESTORM MOD Unlocks Hellfire mode
+* SNIPER MOD    Unlocks Energetic mode
+
+### Nuclear Onslaughtt
+* NANO MOD      Left gun fires rapid weak shots\nRight gun fires powerful plasma blasts
+* FIRESTORM MOD Burst-fires small plasma lasers
+* SNIPER MOD    Fires powerful energy lances
+
+### Monster Frisbee
+* NANO MOD      Weapon slowly regenerates your health when idle
+* FIRESTORM MOD Fires red shots that explode on impact with enemies
+* SNIPER MOD    Shots are unaffected by gravity
+
+### Death's Gaze
+* NANO MOD      Shooting enemies gives you health
+* FIRESTORM MOD Shooting enemies causes them to explode for a second
+* SNIPER MOD    Shooting enemies gives you a\nstacking second of 50% damage resistance
+
+### Hell's Reign
+* NANO MOD      Weapon slowly regenerates your health when idle
+* FIRESTORM MOD Fires red shots that explode on impact with enemies
+* SNIPER MOD    Shots are unaffected by gravity
+
+### Soulstorm Rifle
+* NANO MOD      Weapon slowly regenerates your health when idle
+* FIRESTORM MOD Fires red shots that explode on impact with enemies
+* SNIPER MOD    Shots are unaffected by gravity
+
+### Unmaker
+* THOSE WHO SEEK FORBIDDEN KNOWLEDGE WILL END THEIR DAYS IN TORMENT
+
+### Judge of the Dead
+* NANO MOD      Can fire three times before needing to reload
+* FIRESTORM MOD Fires drunk missiles with increased AOE size and damage
+* SNIPER MOD    Fires hitscan explosive shots
+
+### Hurricane Cannon
+* NANO MOD      Has a chance of gaining ammo instead of using ammo when firing
+* FIRESTORM MOD Increased rate of fire and spread
+* SNIPER MOD    Fires regular rockets
+
+### Neural Stunner
+* NANO MOD      Shots draw enemies into them as they travel
+* FIRESTORM MOD Double damage and increased stun time
+* SNIPER MOD    Fires instantaneous beams
+
+### Baron Blaster
+* NANO MOD      Shots spray constant smaller blasts while travelling
+* FIRESTORM MOD Shots explode into smaller shots, which explode into even smaller shots
+* SNIPER MOD    Shots home in on enemies very aggressively
+
+### Reality Distortion Array
+* NANO MOD      Turns enemies into anything
+* FIRESTORM MOD Turns enemies into explosions
+* SNIPER MOD    Turns enemies into ammo
+
+### BFG Infinity
+* NANO MOD      Fires large blasts that split into smaller ones
+* FIRESTORM MOD Fires a constant spray of deadly arcing energy
+* SNIPER MOD    Fires a constant piercing lightning bolt
+
+### Rigelatin Assault Weapon
+* NANO MOD      Unlocks permanent flamethrower mode
+* FIRESTORM MOD Unlocks permanent rocket mode
+* SNIPER MOD    Unlocks permanent laser mode
+
+
+
