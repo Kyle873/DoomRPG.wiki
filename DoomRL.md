@@ -102,6 +102,7 @@ A list of the assemblies which can be made by combining mod packs with different
 * Plasma Pistol - Any Pistol + PPT
 * Shredder Pistol - Pistol + PT
 * Silenced Pistol - Pistol + TT
+
 ### Handcannon
 * Mini-Missile Pistol - Handcannon + AAT
 
@@ -113,15 +114,19 @@ A list of the assemblies which can be made by combining mod packs with different
 * Heavy Shotgun - Any Shotgun + BB
 * Nano-Shrapnel - Any Shotgun + PPN
 * Auto Shotgun - Shotgun + BBF
+
 ### Combat Shotgun
 * Tactical Shotgun - Combat Shotgun + PT
 * Conqueror Shotgun - Combat Shotgun + BBAP
+
 ### Double Shotgun
 * Focused Double Shotgun - Double Shotgun + PAT
 * Auto Double Shotgun - Double Shotgun + BBF
 * Shredder Shotgun - Double Shotgun + PT
+
 ### Super Shotgun
 * Megaton Shotgun - Super Shotgun + BBBF
+
 ### Plasma Shotgun
 * Plasma Mk.II Shotgun - Plasma Shotgun + BBT
 
@@ -129,11 +134,13 @@ A list of the assemblies which can be made by combining mod packs with different
 ## Chaingun
 * Gatling Gun - Chaingun + BB
 * Bulletstorm Chaingun - Chaingun + BBB
+
 ### Battle Rifle
 * Silenced Battle Rifle - Battle Rifle + TT
 * Bulletstorm Battle Rifle - Battle Rifle + BBB
 * Super Machinegun - Battle Rifle + PBBF
 * Anti-Materiel Rifle - Battle Rifle + SAPP
+
 ### Minigun
 * Autocannon - Minigun + PPFF
 
@@ -143,8 +150,10 @@ A list of the assemblies which can be made by combining mod packs with different
 * Tactical Rocket Launcher - Rocket Launcher + BBB
 * Grenade Launcher - Rocket Launcher + AAA
 * Mother-In-Law - Rocket Launcher + PPNF
+
 ### Missile Launcher
 * Cluster Bomb Launcher - Missile Launcher + BAFF
+
 ### Napalm Launcher
 * Flamethrower - Napalm Launcher + PF
 
@@ -153,9 +162,11 @@ A list of the assemblies which can be made by combining mod packs with different
 * Hyperblaster - Plasma Rifle + ATT
 * Plasma Mk.II Rifle - Plasma Rifle + BBT
 * Plasma Refractor - Plasma Rifle + PPPS
+
 ### Laser Rifle
 * Energy Shotgun - Laser Rifle + BBS
 * Gauss Rifle - Laser Rifle + PAFS
+
 ### Nuclear Plasma Rifle
 * Nuclear Plasma Mk.II Rifle - Nuclear Plasma Rifle + BBT
 * Nuclear Energy Shotgun - Nuclear Plasma Rifle + BBS
