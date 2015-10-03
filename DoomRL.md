@@ -106,6 +106,9 @@ A list of the assemblies which can be made by combining mod packs with different
 ### Handcannon
 * Mini-Missile Pistol - Handcannon + AAT
 
+### Uzi
+* Dual Uzis (Storm assembly) - Uzi + TBB
+
 
 ## Shotgun
 * Elephant Gun - Shotgun + PP
