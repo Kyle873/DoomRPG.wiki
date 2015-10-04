@@ -143,6 +143,7 @@ A list of the assemblies which can be made by combining mod packs with different
 * Bulletstorm Battle Rifle - Battle Rifle + BBB
 * Super Machinegun - Battle Rifle + PBBF
 * Anti-Materiel Rifle - Battle Rifle + SAPP
+* Sniper Rifle - Battle Rifle + SA
 
 ### Minigun
 * Autocannon - Minigun + PPFF
