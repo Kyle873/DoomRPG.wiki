@@ -326,7 +326,7 @@ A list of the assemblies which can be made by combining mod packs with different
 
 ### Soulstorm Rifle
 * NANO MOD      ???
-* FIRESTORM MOD ???
+* FIRESTORM MOD Occasionally fires red railgun beams
 * SNIPER MOD    Fires red shots that bounce off walls
 
 ### Unmaker
