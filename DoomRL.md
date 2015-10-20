@@ -325,9 +325,9 @@ A list of the assemblies which can be made by combining mod packs with different
 * SNIPER MOD    Shots are unaffected by gravity
 
 ### Soulstorm Rifle
-* NANO MOD      Weapon slowly regenerates your health when idle
-* FIRESTORM MOD Fires red shots that explode on impact with enemies
-* SNIPER MOD    Shots are unaffected by gravity
+* NANO MOD      ???
+* FIRESTORM MOD ???
+* SNIPER MOD    Fires red shots that bounce off walls
 
 ### Unmaker
 * THOSE WHO SEEK FORBIDDEN KNOWLEDGE WILL END THEIR DAYS IN TORMENT
