@@ -120,7 +120,7 @@ A list of the assemblies which can be made by combining mod packs with different
 
 ### Combat Shotgun
 * Tactical Shotgun - Combat Shotgun + PT
-* Conqueror Shotgun - Combat Shotgun + BBAP
+* Conqueror Shotgun - Combat Shotgun + BAPF
 
 ### Double Shotgun
 * Focused Double Shotgun - Double Shotgun + PAT
@@ -142,7 +142,7 @@ A list of the assemblies which can be made by combining mod packs with different
 * Silenced Battle Rifle - Battle Rifle + TT
 * Bulletstorm Battle Rifle - Battle Rifle + BBB
 * Super Machinegun - Battle Rifle + PBBF
-* Anti-Materiel Rifle - Battle Rifle + SAPP
+* Anti-Materiel Rifle - Battle Rifle + SSAP
 * Sniper Rifle - Battle Rifle + SA
 
 ### Minigun
