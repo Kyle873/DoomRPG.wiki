@@ -16,8 +16,5 @@ Generally when running the mod, it's a good idea to setup a batch or shell file 
 ### Doom RPG with Brightmaps and Extras
 `gzdoom.exe -file DoomRPG\DoomRPG DoomRPG\DoomRPG-Brightmaps DoomRPG\DoomRPG-Extras`
 
-### Doom RPG with DoomRL
-`gzdoom.exe -file "DoomRL Arsenal Beta 7.94.wad" "DoomRL HUD.wad" DoomRPG\DoomRPG DoomRPG\DoomRPG-RLArsenal`
-
-### Doom RPG with DoomRL and DoomRL Monster Pack
-`C:\games\Doom\gzdoom.exe -file "DoomRL Arsenal Beta 7.94.wad" "DoomRL HUD.wad" "DoomRL Monsters Beta 5.2.wad" DoomRPG\DoomRPG DoomRPG\DoomRPG-RLArsenal DoomRPG\DoomRPG-RLMonsters`
+### Doom RPG with DoomRL Arsenal and DoomRL Monster Pack
+`C:\games\Doom\gzdoom.exe -file "DoomRL Arsenal.wad" "DoomRL HUD.wad" "DoomRL Monsters.wad" DoomRPG\DoomRPG DoomRPG\DoomRPG-RLArsenal DoomRPG\DoomRPG-RLMonsters`
