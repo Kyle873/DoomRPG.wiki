@@ -14,7 +14,6 @@ You must be ranked Private or above in order to sell items.
 Items will sell at 1/10th of their buy price.
 
 # Dropping Items
-If you wish to drop an item for the purposes of making room or giving it to another player in a multiplayer game, you may do so.
 Dropping an item will fail if you are too close to a wall or obstacle which would block you from tossing the item in front of you.
 
 # Locker
