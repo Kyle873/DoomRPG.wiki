@@ -6,7 +6,7 @@ The shop also contains a locker system, where you may withdraw and deposit items
 Credits are the universal currency used by the UAC and are used for purchasing goods in the shop.
 
 # Buying Items
-When buying items, it is important to know that each item has a minimum rank requirement before it can be purchased.
+Each item has a minimum rank requirement before it can be purchased.
 Some items cannot be purchased and are shown for the purposes of allowing you to sell them.
 
 # Selling Items
